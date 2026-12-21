@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Relógio digital: visor com "12:34". Desenhado no canvas "Ícones do Meus Widgets". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M6.5,4H17.5A4,4 0,0 1,21.5,8V16A4,4 0,0 1,17.5,20H6.5A4,4 0,0 1,2.5,16V8A4,4 0,0 1,6.5,4Z" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M6,8.5v7M7.8,8.5h2v3.5h-2v3.5h2M14,8.5h2v7h-2M14,12h2M17.6,8.5V12h1.9M19.5,8.5v7" android:strokeWidth="1.3"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M12,10.5h0.01M12,13.5h0.01" android:strokeWidth="2.2"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+</vector>

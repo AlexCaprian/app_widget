@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meus Widgets</string>
+    <string name="clock_widget_name">Relógio digital</string>
+    <string name="clock_widget_description">Hora em números, com foto de fundo da galeria</string>
+    <string name="weather_widget_name">Clima</string>
+    <string name="weather_widget_description">Temperatura e clima da cidade que você escolher</string>
+    <string name="analog_widget_name">Relógio analógico</string>
+    <string name="analog_widget_description">Ponteiros simulando um relógio de verdade</string>
+    <string name="calendar_widget_name">Calendário</string>
+    <string name="event_widget_name">Marcar um dia</string>
+    <string name="event_widget_description">Quantos dias faltam para uma data; no dia, mostra \"É hoje!\"</string>
+    <string name="gospel_widget_name">Evangelho do dia</string>
+    <string name="gospel_widget_description">Evangelho do dia da Canção Nova; tocar abre o texto completo</string>
+    <string name="calendar_widget_description">O mês inteiro com o dia de hoje em destaque</string>
+</resources>

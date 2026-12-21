@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desenhado no canvas "Ícones do Meus Widgets": traço fino com degradê azul. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M8.5,3.5v1.2M3.5,8.5h1.2M5,5l0.9,0.9M12,5l-0.9,0.9" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M5.6,11.2a3.5,3.5 0,0 1,6 -3.6" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M8,19.5h9a3.5,3.5 0,0 0,0.4 -7a5,5 0,0 0,-9.6 1.6A3,3 0,0 0,8 19.5z" android:strokeWidth="1.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="3" android:startY="3" android:endX="21" android:endY="21"
+                android:startColor="#FF34C8E8" android:endColor="#FF4E4AF2" />
+        </aapt:attr>
+    </path>
+</vector>
